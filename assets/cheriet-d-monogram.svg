@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 756 756" role="img" aria-labelledby="title desc">
+<title id="title">Cheriet D monogram</title>
+<desc id="desc">The cyan and blue gradient D monogram used as the Cheriet personal brand mark.</desc>
+<defs>
+  <linearGradient id="cheriet-gradient" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#31d2d7"/>
+    <stop offset=".48" stop-color="#23b2d5"/>
+    <stop offset="1" stop-color="#168fd3"/>
+  </linearGradient>
+</defs>
+<polygon points="1,23 1,182 415,182 441,185 467,191 494,201 516,213 537,229 556,249 572,273 583,297 591,325 596,362 596,393 593,420 586,449 578,470 566,492 550,513 526,535 506,548 482,559 460,566 441,570 415,573 225,573 224,572 498,298 326,298 305,303 287,312 276,320 23,573 1,573 1,732 421,732 422,731 437,731 464,728 517,717 545,708 567,699 593,686 623,667 649,646 670,625 691,599 710,569 726,536 739,499 746,471 752,435 754,400 755,399 755,356 754,355 754,340 751,312 745,279 736,246 723,212 710,186 691,156 670,130 649,109 631,94 605,76 567,56 545,47 517,38 464,27 437,24 423,24 422,23" fill="url(#cheriet-gradient)"/>
+</svg>
