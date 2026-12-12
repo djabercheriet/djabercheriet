@@ -30,16 +30,34 @@
   </tr>
 </table>
 
-## STACK
+## TECHNOLOGY & TOOLKIT
 
+<p><strong>Current development focus</strong></p>
 <p>
-  <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,electron,cs,dotnet,python,php,ruby,rails&perline=12" alt="Development technologies" />
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,electron&perline=6" alt="TypeScript, JavaScript, React, Next.js, Node.js and Electron" />
 </p>
+<p><sub>Building web applications, desktop software, and data-driven product workflows.</sub></p>
+
+<p><strong>Languages & frameworks</strong></p>
 <p>
-  <img src="https://skillicons.dev/icons?i=postgres,sqlite,supabase,linux,windows,git,github&perline=7" alt="Data and systems technologies" />
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,ruby,rails,python,php,laravel&perline=7" alt="C sharp, .NET, Ruby, Ruby on Rails, Python, PHP and Laravel" />
+</p>
+<p><sub>Experience across multiple language ecosystems, with depth varying by project and use case.</sub></p>
+
+<p><strong>Databases, platforms & delivery</strong></p>
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,sqlite,supabase,tailwind,vite,playwright,vercel&perline=7" alt="PostgreSQL, SQLite, Supabase, Tailwind CSS, Vite, Playwright and Vercel" />
 </p>
 
-<sub>Current focus: React, Next.js, TypeScript and Electron. Other technologies reflect practical project work and ongoing learning.</sub>
+<p><strong>Systems & engineering tools</strong></p>
+<p>
+  <img src="https://skillicons.dev/icons?i=linux,windows,git,github,bash,docker&perline=6" alt="Linux, Windows, Git, GitHub, Bash and Docker" />
+</p>
+<p><sub>IT support · System troubleshooting · Networking · Deployment · Version control · Testing</sub></p>
+
+**Security practice:** security fundamentals, authentication and authorization, secure application boundaries, and Metasploit in controlled learning labs.
+
+<sub>Technology icons represent a mix of hands-on project work, practical use, and ongoing learning — not equal depth in every tool.</sub>
 
 ## SELECTED BUILDS
 
@@ -49,6 +67,12 @@
 | [**PerfumeOS**](https://github.com/djabercheriet/PerfumeOS-Releases) | Fragrance retail, formulation and production |
 | [**InvoiceHub**](https://github.com/djabercheriet/InvoiceHub) | Business invoicing and financial operations |
 | [**Portfolio & CMS**](https://portfolio.cherdhub.com) | Personal website and custom content platform |
+
+<p align="center">
+  <sub>Product releases, documentation and case studies are available through the linked repositories and portfolio.</sub>
+</p>
+
+## GITHUB ACTIVITY
 
 <p align="center">
   <img height="135" src="https://github-readme-stats.vercel.app/api?username=djabercheriet&show_icons=true&hide_title=true&hide_border=true&rank_icon=github&theme=transparent" alt="GitHub activity" />
