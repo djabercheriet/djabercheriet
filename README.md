@@ -3,7 +3,9 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2600&pause=900&color=29B8D5&center=true&vCenter=true&width=760&height=34&lines=Full-Stack+Developer;Web+%26+Desktop+Applications;IT+Operations;Security-Minded+Engineering" alt="Animated role title" />
+  <strong>Full-Stack Developer · Web & Desktop Applications · IT Operations</strong>
+  <br />
+  <sub>Security-minded engineering</sub>
 </p>
 
 <p align="center">
