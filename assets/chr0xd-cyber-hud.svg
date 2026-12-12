@@ -8,7 +8,7 @@
 <rect width="1400" height="360" rx="22" fill="url(#b)"/><rect width="1400" height="360" rx="22" fill="url(#g)"/>
 <path d="M28 56V28H56M1344 28H1372V56M28 304V332H56M1344 332H1372V304" fill="none" stroke="#26c6e3" stroke-width="2"/>
 <path d="M70 24H1330M70 336H1330" stroke="#1e7897" opacity=".55"/>
-<path d="M88 106H130C158 106 172 125 172 155C172 186 153 206 124 206H88V106ZM113 133V180H126C139 180 147 171 147 155C147 141 139 133 126 133H113Z" fill="url(#c)"/>
+
 <text x="205" y="116" fill="#55d9e9" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="4">PERSONAL DIGITAL WORKSPACE</text>
 <text x="200" y="185" fill="#f0f8fc" font-family="Arial,sans-serif" font-size="66" font-weight="700">Chr0xD</text>
 <text x="205" y="224" fill="#8eddea" font-family="monospace" font-size="15" letter-spacing="2">BUILD / SECURE / INNOVATE</text>
@@ -18,7 +18,7 @@
 <text x="852" y="58" fill="#55d9e9" font-family="monospace" font-size="11" letter-spacing="2">CHR0XD / LIVE SYSTEM MONITOR</text><text x="1325" y="58" fill="#39e2a5" text-anchor="end" font-family="monospace" font-size="10">● ACTIVE</text>
 <path d="M850 74H1330M850 286H1330" stroke="#1b5b75"/>
 <g transform="translate(1083 180)" fill="none"><circle r="112" stroke="#1a5d78" stroke-dasharray="3 8"/><circle r="90" stroke="#20789a" stroke-dasharray="12 7"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="28s" repeatCount="indefinite"/></circle><circle r="69" stroke="#23b7d9" stroke-width="2" stroke-dasharray="42 12 4 12"><animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="18s" repeatCount="indefinite"/></circle><circle r="50" stroke="#3bd4e9" opacity=".3"/><path d="M-128 0H128M0 -128V128" stroke="#2b9cbd" opacity=".3"/><path d="M0 0V-110" stroke="#48dced" stroke-width="2"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="8s" repeatCount="indefinite"/></path></g>
-<circle cx="1083" cy="180" r="43" fill="#09283b" stroke="#35cce6" stroke-width="1.5"/><path d="M1060 156H1080C1096 156 1106 166 1106 181C1106 197 1095 205 1079 205H1060V156ZM1074 170V192H1081C1088 192 1093 188 1093 181C1093 174 1088 170 1081 170H1074Z" fill="url(#c)"/>
+<circle cx="1083" cy="180" r="10" fill="#0a3447" stroke="#42d9ef" stroke-width="1.6"/><circle cx="1083" cy="180" r="3" fill="#a2f6ff"/>
 <circle cx="1083" cy="180" r="60" fill="none" stroke="#39d8ed" opacity=".35"><animate attributeName="r" values="56;78;56" dur="3.5s" repeatCount="indefinite"/><animate attributeName="opacity" values=".4;0;.4" dur="3.5s" repeatCount="indefinite"/></circle>
 <g transform="translate(852 96)" fill="#26bddd"><rect x="0" y="18" width="7" height="28"><animate attributeName="height" values="28;42;28" dur="1.2s" repeatCount="indefinite"/></rect><rect x="12" y="7" width="7" height="39"><animate attributeName="height" values="39;22;39" dur="1.5s" repeatCount="indefinite"/></rect><rect x="24" y="14" width="7" height="32"><animate attributeName="height" values="32;44;32" dur="1.1s" repeatCount="indefinite"/></rect><rect x="36" y="4" width="7" height="42"><animate attributeName="height" values="42;28;42" dur="1.6s" repeatCount="indefinite"/></rect></g>
 <text x="852" y="158" fill="#62cfe0" font-family="monospace" font-size="9">ACTIVITY</text>
