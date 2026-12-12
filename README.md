@@ -51,7 +51,7 @@
 
 <p><strong>Systems & engineering tools</strong></p>
 <p>
-  <img src="https://skillicons.dev/icons?i=linux,windows,git,github,bash,docker&perline=6" alt="Linux, Windows, Git, GitHub, Bash and Docker" />
+  <img src="https://skillicons.dev/icons?i=linux,windows,git,github,bash&perline=5" alt="Linux, Windows, Git, GitHub and Bash" />
 </p>
 <p><sub>IT support · System troubleshooting · Networking · Deployment · Version control · Testing</sub></p>
 
